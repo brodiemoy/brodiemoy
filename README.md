@@ -1,7 +1,7 @@
 
 # Hi! 👋 I'm Brodie Moy
 
-I'm a **Computer Science student at UMass Amherst (B.S. May 2028)** focused on **software engineering**.
+I'm a **Computer Science student at UMass Amherst (B.S. May 2028)** focused on **software engineering** and **artificial intelligence**.
 
 ## 🚀 Projects
 
